@@ -1,0 +1,6 @@
+Track_ID,Vehicle_Class,Frames_Tracked,Direction,Avg_Speed_kmh
+1,Bus/Truck,28,Leftbound,24.27
+8,Bus/Truck,23,Rightbound,48.00
+10,Bus/Truck,27,Leftbound,31.33
+15,Bus/Truck,24,Leftbound,34.74
+24,Motorcycle,17,Leftbound,13.11

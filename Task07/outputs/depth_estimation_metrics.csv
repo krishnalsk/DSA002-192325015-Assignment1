@@ -1,0 +1,5 @@
+Region,Mean_Disparity_px,Estimated_Depth_m,Reference_Depth_m,Abs_Error_m,Error_Pct
+Foreground Aloe Leaves,65.31,3.055,2.15,0.905,42.09%
+Left Pot Region,65.25,3.058,2.45,0.608,24.81%
+Right Foliage,109.06,1.829,2.95,1.121,37.99%
+Background Wall,52.12,3.828,4.20,0.372,8.86%

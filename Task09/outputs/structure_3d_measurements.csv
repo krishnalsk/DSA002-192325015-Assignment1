@@ -1,0 +1,6 @@
+Structural_Segment,Estimated_3D_mm,Reference_mm,Abs_Error_mm,Error_Pct
+Adjacent Horizontal Span (1 sq),24.89,25.00,0.11,0.42%
+Horizontal 4-Square Span,99.77,100.00,0.23,0.23%
+Full Row Width (8 sq),199.98,200.00,0.02,0.01%
+Full Column Height (5 sq),124.73,125.00,0.27,0.22%
+Diagonal Structural Span,235.76,235.85,0.09,0.04%

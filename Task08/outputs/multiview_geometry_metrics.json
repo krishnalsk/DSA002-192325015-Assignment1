@@ -1,0 +1,65 @@
+{
+  "detector_comparison": [
+    {
+      "detector": "SIFT",
+      "kp1": 2674,
+      "kp2": 3506,
+      "good_matches": 520,
+      "ransac_inliers": 369,
+      "inlier_ratio_pct": 70.96,
+      "time_ms": 181.82
+    },
+    {
+      "detector": "ORB",
+      "kp1": 1500,
+      "kp2": 1500,
+      "good_matches": 156,
+      "ransac_inliers": 116,
+      "inlier_ratio_pct": 74.36,
+      "time_ms": 115.57
+    },
+    {
+      "detector": "AKAZE",
+      "kp1": 2420,
+      "kp2": 2882,
+      "good_matches": 267,
+      "ransac_inliers": 199,
+      "inlier_ratio_pct": 74.53,
+      "time_ms": 110.74
+    }
+  ],
+  "fundamental_matrix_F": [
+    [
+      -4.8e-05,
+      -0.014398,
+      1.786357
+    ],
+    [
+      0.014386,
+      9e-06,
+      -4.586117
+    ],
+    [
+      -1.769978,
+      4.578106,
+      1.0
+    ]
+  ],
+  "essential_matrix_E": [
+    [
+      -13.971544,
+      -4167.437899,
+      -883.011718
+    ],
+    [
+      4164.048699,
+      2.476084,
+      166.388761
+    ],
+    [
+      872.659516,
+      -170.662288,
+      -1.377542
+    ]
+  ]
+}
